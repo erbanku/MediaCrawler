@@ -1,5 +1,5 @@
 httpx==0.24.0
-Pillow==12.1.1
+Pillow==12.2.0
 playwright==1.33.0
 tenacity==8.2.2
 tornado==6.5.5
